@@ -2,6 +2,7 @@ import "./globals.css";
 import type { Metadata } from "next";
 import Script from "next/script";
 import ChatWidget from "@/components/ChatWidget";
+import ContactBarTwo from "@/components/ContactBarTwo";
 
 export const metadata: Metadata = {
   title: {
@@ -131,9 +132,10 @@ export default function RootLayout({
         />
       </head>
 
-      <body>
+      <body className="pb-16 md:pb-0">
         {children}
         <ChatWidget />
+        <ContactBarTwo />
         {/* ✅ Google Analytics */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-EJE8X4GC1P"

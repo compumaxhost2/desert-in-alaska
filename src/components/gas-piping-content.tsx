@@ -8,7 +8,7 @@ export default function GasPipingContent() {
   return (
     <main className="bg-[#faf8f5]">
       {/* HERO */}
-      <section className="relative h-[60vh] flex items-center justify-center text-center">
+      <section className="relative py-12 sm:py-16 flex items-center justify-center text-center">
         <Image
           src="/service-four.webp"
           alt="Commercial Gas Piping Installation Detroit MI"
@@ -38,7 +38,7 @@ export default function GasPipingContent() {
       </section>
 
       {/* INTRO */}
-      <section className="max-w-6xl mx-auto px-4 py-10">
+      <section className="max-w-6xl mx-auto px-4 pt-8 pb-10 sm:pt-10 sm:pb-12">
         <h2 className="text-2xl sm:text-3xl font-semibold text-[#2b1a12]">
           Commercial Gas Piping & Mechanical Services in Detroit, MI
         </h2>

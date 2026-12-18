@@ -1,7 +1,6 @@
 import AboutUs from "@/components/AboutUs";
 import Contact from "@/components/Contact";
 import ContactBar from "@/components/ContactBar";
-import ContactBarTwo from "@/components/ContactBarTwo";
 import FaqHomePage from "@/components/FaqHomePage";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
@@ -20,7 +19,6 @@ export default function Page() {
       <TopBar />
       <Header />
       <Hero />
-    <ContactBarTwo />
       <ContactBar />
       <ServicesOfferedAfterHero />
       <WhatWeDoAndIndustriesWeServe />  

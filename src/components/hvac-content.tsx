@@ -9,7 +9,7 @@ export default function HVACContent() {
   return (
     <main className="bg-[#faf8f5]">
       {/* HERO */}
-      <section className="relative h-[60vh] flex items-center justify-center text-center">
+      <section className="relative py-12 sm:py-16 flex items-center justify-center text-center">
         <Image
           src="/service-two.webp"
           alt="Commercial HVAC Installation and Repair Detroit MI"
@@ -39,8 +39,8 @@ export default function HVACContent() {
       </section>
 
       {/* INTRO */}
-      <section className="max-w-6xl mx-auto px-4 py-14">
-        <p className="mt-4 text-[#5a4a42] leading-relaxed">
+      <section className="max-w-6xl mx-auto px-4 pt-8 pb-10 sm:pt-10 sm:pb-12">
+        <p className="text-[#5a4a42] leading-relaxed">
           Desert In Alaska Corp provides expert{" "}
           <Link href="/" className="text-blue-600  hover:text-blue-800">
             commercial HVAC services in Metro Detroit

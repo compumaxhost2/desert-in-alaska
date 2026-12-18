@@ -9,7 +9,7 @@ export default function KitchenExhaustContent() {
   return (
     <main className="bg-[#faf8f5]">
       {/* HERO */}
-      <section className="relative h-[60vh] flex items-center justify-center text-center">
+      <section className="relative py-12 sm:py-16 flex items-center justify-center text-center">
         <Image
           src="/service-three.webp"
           alt="Commercial Kitchen Exhaust Systems Detroit MI"
@@ -39,7 +39,7 @@ export default function KitchenExhaustContent() {
       </section>
 
       {/* INTRO */}
-      <section className="max-w-6xl mx-auto px-4 py-14">
+      <section className="max-w-6xl mx-auto px-4 pt-8 pb-10 sm:pt-10 sm:pb-12">
         <h2 className="text-2xl sm:text-3xl font-semibold text-[#2b1a12]">
           Kitchen Exhaust Services We Provide in Detroit
         </h2>
