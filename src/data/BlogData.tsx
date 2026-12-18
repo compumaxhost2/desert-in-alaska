@@ -2163,7 +2163,7 @@ export const blogs: BlogPost[] = [
           to unexpected breakdowns.
         </p>
         <p>
-          Understanding the relationship between   <Link href="https://www.desertinalaska.com/services/commercial-hvac-detroit" className="text-[#8b5428] hover:underline">Detroit weather and commercial HVAC systems</Link> can help business owners and facility managers make
+          Understanding the relationship between   <Link href="/services/commercial-hvac-detroit" className="text-[#8b5428] hover:underline">Detroit weather and commercial HVAC systems</Link> can help business owners and facility managers make
           better maintenance decisions. Seasonal inspections, timely repairs,
           proper system sizing, and professional HVAC service can all help a
           commercial system perform more reliably throughout the year.
@@ -2201,7 +2201,7 @@ export const blogs: BlogPost[] = [
               equipment.
             </p>
             <p>
-              For this reason, <Link href="https://www.desertinalaska.com/services/commercial-hvac-detroit" className="text-[#8b5428] hover:underline"> commercial HVAC maintenance in Detroit</Link> should
+              For this reason, <Link href="/services/commercial-hvac-detroit" className="text-[#8b5428] hover:underline"> commercial HVAC maintenance in Detroit</Link> should
               account for seasonal weather rather than treating HVAC service as
               an occasional repair task.
             </p>
@@ -2823,7 +2823,7 @@ export const blogs: BlogPost[] = [
               temperatures rise, fall, or change unexpectedly.
             </p>
             <p>
-              <Link href="https://www.desertinalaska.com/services/commercial-hvac-detroit" className="text-[#8b5428] hover:underline">Explore Commercial HVAC Services in Detroit from Desert in Alaska</Link>
+              <Link href="/services/commercial-hvac-detroit" className="text-[#8b5428] hover:underline">Explore Commercial HVAC Services in Detroit from Desert in Alaska</Link>
             </p>
             <p>
               Whether your building needs seasonal HVAC maintenance,
@@ -3235,7 +3235,7 @@ export const blogs: BlogPost[] = [
           <>
             <p>
               <Link
-                href="https://www.desertinalaska.com/"
+                href="/"
                 className="text-[#8b5428] hover:underline"
               >
                 Desert In Alaska
@@ -4545,7 +4545,7 @@ export const blogs: BlogPost[] = [
             <p className="mt-4">
               Learn more about their services at{" "}
               <a
-                href="`http`s://www.desertinalaska.com/"
+                href="/"
                 className="text-[#8b5428] underline"
               >
                 desertinalaska
@@ -4761,7 +4761,7 @@ export const blogs: BlogPost[] = [
 
             <p>
               These conditions force{" "}
-              <a href="https://www.desertinalaska.com">HVAC</a>
+              <Link href="/" className="text-[#8b5428] underline">HVAC</Link>
               systems to operate harder and longer than systems in milder
               climates.
             </p>
@@ -6405,7 +6405,7 @@ export const blogs: BlogPost[] = [
     description: (
       <>
         Safe and efficient{" "}
-        <Link href="/blog/gas-piping-detroit" className="text-amber-900">
+        <Link href="/services/gas-piping-detroit" className="text-amber-900">
           commercial gas piping installation in Detroit, MI
         </Link>{" "}
         requires licensed professionals, strict adherence to safety codes, and
@@ -6729,10 +6729,10 @@ export const blogs: BlogPost[] = [
             here:
             <br />
             <Link
-              href="https://www.desertinalaska.com/services/commercial-hvac-detroit"
+              href="/services/commercial-hvac-detroit"
               className="text-[#82512e] hover:text-blue-500 underline text-md font-medium md:text-lg"
             >
-              https://www.desertinalaska.com/services/commercial-hvac-detroit
+              /services/commercial-hvac-detroit
             </Link>
           </>
         ),
@@ -7005,10 +7005,10 @@ export const blogs: BlogPost[] = [
             For trusted and professional HVAC solutions, visit:
             <br />
             <Link
-              href="https://www.desertinalaska.com"
+              href="/"
               className="text-[#82512e] hover:text-blue-500 underline text-md font-medium md:text-lg"
             >
-              https://www.desertinalaska.com
+              Desert In Alaska Homepage
             </Link>
           </>
         ),
@@ -7245,146 +7245,277 @@ export const blogs: BlogPost[] = [
   },
   {
     slug: "kitchen-exhaust-hood-ventilation-system",
-    title: "Kitchen Exhaust Hood & Ventilation System for Restaurants",
-    lastUpdated: "Jan 17, 2026", // optional for SEO
-    metaTitle:
-      "Kitchen Exhaust Hood Installation & Ventilation System for Restaurants",
-
+    title: "Commercial Kitchen Ventilation Systems for Restaurants: A Complete Guide",
+    lastUpdated: "December 1, 2026",
+    metaTitle: "Ventilation Systems for Restaurants | Detroit Guide",
     metaDescription:
-      "Professional kitchen exhaust hood and ventilation system installation for restaurants. Improve fire safety, remove smoke and grease, and stay compliant.",
-
+      "Explore ventilation systems for restaurants in Detroit. Learn about exhaust hoods, grease ducts, exhaust fans and make-up air systems.",
     metaKeywords:
-      "kitchen exhaust hood, restaurant ventilation system, commercial kitchen hood",
-
-    description:
-      "A properly installed kitchen exhaust hood removes heat, smoke, and grease while keeping restaurants safe and compliant with fire and health regulations.",
-
-    alt: "",
-    image: "/blog/blog1.webp",
-
+      "ventilation systems for restaurants, commercial kitchen ventilation systems, restaurant ventilation systems Detroit, commercial kitchen exhaust systems Detroit, restaurant exhaust hoods, commercial kitchen exhaust fans, grease ductwork, make-up air systems, restaurant ventilation installation, Metro Detroit kitchen ventilation",
+    description: (
+      <>
+        <p>
+          A properly designed commercial kitchen ventilation system removes smoke, grease-laden vapors, heat, steam and cooking odors from restaurant kitchens. It helps maintain appropriate airflow, supports kitchen safety and creates a more comfortable working environment for food service employees.
+        </p>
+        <p className="mt-4">
+          For restaurants, hotels, cafeterias and other commercial food service facilities, choosing the right ventilation equipment is an important part of kitchen planning. A complete system may include commercial exhaust hoods, grease filters, exhaust fans, grease ductwork and make-up air equipment.
+        </p>
+        <p className="mt-4">
+          <strong>Desert In Alaska Corp installs complete commercial restaurant ventilation systems in Detroit and Metro Detroit</strong>, including kitchen exhaust hoods, ductwork, exhaust fans and make-up air systems.
+        </p>
+        <p className="mt-4">
+          Learn more about our{" "}
+          <Link href="/services/kitchen-exhaust-systems-detroit" className="text-[#8b5428] hover:underline">
+            Commercial Kitchen Exhaust Systems in Detroit
+          </Link>
+          , including the ventilation equipment and installation services available for commercial kitchens.
+        </p>
+        <p className="mt-4">
+          If you are opening a restaurant, renovating an existing commercial kitchen or planning to replace outdated exhaust equipment, understanding how these systems work can help you make informed installation decisions.
+        </p>
+      </>
+    ),
+    alt: "Commercial Kitchen Ventilation Systems for Restaurants: Complete Guide to Exhaust Hoods, Air Quality, and Kitchen Safety",
+    image: "/blog/kitchen-exhaust-hood-ventilation-system.webp",
     sections: [
       {
-        title: "Running a Safe & Compliant Restaurant Kitchen",
+        title: "What Is a Commercial Kitchen Ventilation System?",
         paragraph: (
           <>
-            Running a successful restaurant isn’t just about great food. A safe,
-            clean, and compliant kitchen is equally important. One of the most
-            critical systems in any commercial kitchen is the{" "}
-            <Link
-              href="/services/kitchen-exhaust-systems-detroit"
-              className="text-[#8b5428] hover:text-blue-800 underline"
-            >
-              kitchen exhaust hood and ventilation system
-            </Link>
-            . A properly installed system removes heat, smoke, grease, and odors
-            while helping your restaurant meet fire and health safety
-            requirements.
+            <p>A commercial kitchen ventilation system is an integrated arrangement of equipment that captures and removes heat, smoke, grease particles, steam and cooking emissions from a professional kitchen.</p>
+            <p className="mt-4">Unlike ordinary residential ventilation, commercial kitchen systems must account for cooking equipment, appliance output, hood configuration, exhaust airflow, duct routing and replacement air.</p>
+            <p className="mt-4">A typical restaurant ventilation system may include:</p>
+            <ul className="list-disc pl-6 my-4 space-y-2">
+              <li><strong>Commercial kitchen exhaust hood:</strong> Captures cooking emissions above appliances.</li>
+              <li><strong>Grease filters:</strong> Capture grease particles before exhaust air enters the ductwork.</li>
+              <li><strong>Grease ductwork:</strong> Carries grease-laden exhaust air toward the outdoor discharge point.</li>
+              <li><strong>Exhaust fan:</strong> Moves contaminated air through the exhaust system.</li>
+              <li><strong>Make-up air system:</strong> Supplies replacement air to compensate for exhausted air.</li>
+              <li><strong>Fire protection equipment:</strong> Provides appropriate fire protection for commercial cooking operations where required.</li>
+            </ul>
+            <p>Each component must be selected and coordinated with the others. Installing a powerful exhaust fan alone does not guarantee effective kitchen ventilation.</p>
           </>
         ),
       },
-
       {
-        title: "What Is a Kitchen Exhaust Hood System?",
+        title: "Why Do Restaurants Need Proper Ventilation Systems?",
         paragraph: (
           <>
-            A kitchen exhaust hood is installed above cooking equipment such as
-            stoves, grills, fryers, and ovens. Its main purpose is to remove
-            smoke and steam, control excess heat and moisture, capture grease
-            particles, and eliminate cooking odors. The system pulls
-            contaminated air through filters and ductwork Vand releases it
-            safely outside.
+            <p>Restaurant kitchens generate heat, smoke, steam and airborne cooking emissions throughout the day. Without appropriate ventilation, these conditions can affect employees, equipment and the surrounding building.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">1. Remove Smoke and Cooking Fumes</p>
+            <p className="mt-2">Grills, fryers, ranges and other cooking appliances release smoke and airborne cooking emissions. An appropriately designed exhaust hood captures these emissions near their source and directs them through the exhaust system.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">2. Manage Grease-Laden Vapors</p>
+            <p className="mt-2">Cooking equipment that produces grease-laden vapors requires appropriate exhaust arrangements. Grease filters help capture grease particles, while properly constructed ductwork carries the remaining exhaust air outside. Regular inspection and cleaning are important because accumulated grease can create a serious fire hazard.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">3. Control Kitchen Heat and Steam</p>
+            <p className="mt-2">Commercial cooking equipment produces considerable heat and moisture. Proper ventilation helps remove excess heat and steam, contributing to a more comfortable working environment for restaurant employees.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">4. Improve Indoor Air Quality</p>
+            <p className="mt-2">Effective exhaust ventilation helps remove unwanted cooking odors, smoke and airborne contaminants from the cooking area. The system must also account for replacement air so that the kitchen maintains appropriate airflow.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">5. Support Commercial Kitchen Fire Safety</p>
+            <p className="mt-2">Grease accumulation inside hoods and ductwork can increase fire hazards. Proper equipment selection, installation, cleaning and appropriate fire suppression provisions are important elements of commercial kitchen fire protection.</p>
+            <p className="mt-4">For additional information about protecting commercial cooking operations, explore our{" "}<Link href="/services/commercial-fire-suppression-detroit" className="text-[#8b5428] hover:underline">Commercial Kitchen Fire Suppression Systems</Link>.</p>
           </>
         ),
       },
-
       {
-        title: "Why Proper Ventilation Is Essential",
+        title: "Types of Commercial Kitchen Ventilation Systems",
         paragraph: (
           <>
-            Proper ventilation improves fire safety and ensures code compliance.
-            Grease buildup is a major fire hazard, and a well-designed exhaust
-            system helps meet NFPA and local fire codes. It also improves air
-            quality, prevents smoke-filled kitchens, keeps temperatures cooler,
-            and helps restaurants pass health inspections without penalties.
+            <p>Different cooking appliances require different exhaust arrangements. The correct system depends on the cooking process, appliance specifications, building configuration and applicable mechanical and fire codes.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Type I Commercial Kitchen Exhaust Hoods</p>
+            <p className="mt-2">Type I hoods are designed for cooking equipment that produces grease-laden vapors.</p>
+            <p className="mt-2">Common applications include:</p>
+            <ul className="list-disc pl-6 my-4 space-y-2"><li>Deep fryers</li><li>Commercial griddles</li><li>Charbroilers</li><li>Commercial grills</li><li>Certain ranges and cooking appliances</li></ul>
+            <p>These hoods generally incorporate grease removal devices and connect to grease ductwork designed for commercial cooking applications. Appropriate fire protection provisions must also be considered as part of the overall installation.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Type II Commercial Kitchen Exhaust Hoods</p>
+            <p className="mt-2">Type II hoods are generally used for equipment that produces heat, steam or moisture without grease-laden vapors.</p>
+            <p className="mt-2">Possible applications include:</p>
+            <ul className="list-disc pl-6 my-4 space-y-2"><li>Certain commercial ovens</li><li>Dishwashing equipment</li><li>Steam equipment</li><li>Other approved non-grease-producing appliances</li></ul>
+            <p>Type II hoods are not interchangeable with Type I hoods. The appropriate configuration must be determined from the appliance characteristics and applicable code requirements.</p>
           </>
         ),
       },
-
       {
-        title: "Types of Commercial Kitchen Exhaust Hoods",
+        title: "Commercial Kitchen Exhaust Fan Systems",
         paragraph: (
           <>
-            Type I exhaust hoods are designed for heavy-duty cooking equipment
-            that produces grease and smoke, such as fryers, grills,
-            charbroilers, and woks. These are required for most restaurants.
-            Type II exhaust hoods are used for heat and steam with minimal
-            grease, such as dishwashers, ovens, and steamers.
+            <p>Exhaust fans move contaminated air through the hood and ductwork before discharging it outside.</p>
+            <p className="mt-4">Common considerations when selecting an exhaust fan include:</p>
+            <ul className="list-disc pl-6 my-4 space-y-2"><li>Required exhaust airflow</li><li>Hood configuration</li><li>Duct dimensions and routing</li><li>Static pressure requirements</li><li>Fan location</li><li>Discharge arrangement</li><li>Equipment compatibility</li></ul>
+            <p>An improperly selected fan may contribute to poor hood capture, excessive noise or airflow imbalance.</p>
           </>
         ),
       },
-
       {
-        title: "Key Components of a Ventilation System",
+        title: "Commercial Kitchen Make-Up Air Systems",
         paragraph: (
           <>
-            A complete restaurant ventilation system includes an exhaust hood
-            canopy, grease filters, ductwork, exhaust fan, make-up air unit, and
-            fire suppression system . All components must work together to
-            ensure safe and efficient operation.
+            <p>A make-up air system supplies replacement air to compensate for the air removed by kitchen exhaust equipment.</p>
+            <p className="mt-4">For example, when a restaurant exhaust fan removes air from the kitchen, replacement air must enter the building to maintain an appropriate air balance.</p>
+            <p className="mt-4">Insufficient make-up air can contribute to:</p>
+            <ul className="list-disc pl-6 my-4 space-y-2"><li>Negative building pressure</li><li>Difficulty opening entrance doors</li><li>Drafts near kitchen workstations</li><li>Reduced hood capture performance</li><li>Uncomfortable indoor conditions</li></ul>
+            <p>Make-up air equipment should be coordinated with the exhaust and building HVAC design.</p>
           </>
         ),
       },
-
       {
-        title: "Signs Your Restaurant Needs Better Ventilation",
+        title: "What Are the Main Components of a Restaurant Exhaust System?",
         paragraph: (
           <>
-            Common warning signs include excessive smoke, strong cooking odors
-            in dining areas, an overheated kitchen environment, frequent fire
-            alarms, or failed health inspections. If these issues occur, your
-            ventilation system may need professional servicing or an upgrade.
+            <p>A complete restaurant exhaust installation involves several interconnected components.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Commercial Kitchen Exhaust Hood</p>
+            <p className="mt-2">The exhaust hood is positioned above the cooking appliances to capture smoke, heat, grease-laden vapors and other cooking emissions. Its dimensions and configuration depend on the appliance arrangement, cooking process and required capture performance.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Grease Filters</p>
+            <p className="mt-2">Grease filters remove grease particles from exhaust air before it enters the duct system. Filters must be suitable for the hood and installed according to the equipment manufacturer&apos;s instructions. They also require appropriate cleaning and maintenance.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Commercial Kitchen Grease Ductwork</p>
+            <p className="mt-2">Grease ductwork transports exhaust air from the hood toward the exterior of the building. Its construction, routing, access provisions, clearances and installation details must meet applicable requirements. Poorly planned duct routing can create installation challenges and affect the overall system design.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Commercial Exhaust Fan</p>
+            <p className="mt-2">The exhaust fan provides the airflow needed to move cooking emissions through the ventilation system. Fan selection should account for the complete exhaust arrangement rather than relying only on the size of the kitchen.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Make-Up Air Equipment</p>
+            <p className="mt-2">Make-up air equipment introduces replacement air into the building. It helps coordinate the amount of air entering the kitchen with the amount removed by exhaust equipment.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Kitchen Hood Fire Suppression Equipment</p>
+            <p className="mt-2">Commercial cooking operations may require dedicated fire suppression protection. The system must be selected and installed according to the cooking equipment, applicable fire protection standards and local requirements. Kitchen ventilation and fire suppression are related but distinct systems. Both should be considered during project planning.</p>
           </>
         ),
       },
-
       {
-        title: "Why Professional Installation Matters",
+        title: "How Does Commercial Kitchen Ventilation Work?",
         paragraph: (
           <>
-            Poor installation can lead to inefficient airflow, increased fire
-            risk, higher energy bills, and code violations. Professional
-            installation ensures your system is designed correctly for your
-            kitchen layout, equipment, and local regulations.
+            <p>A commercial kitchen ventilation system operates through a coordinated process of capturing, filtering, transporting and replacing air.</p>
+            <ol className="list-decimal pl-6 my-4 space-y-2"><li><strong>Capture:</strong> The exhaust hood captures smoke, heat, grease-laden vapors and other cooking emissions above the appliances.</li><li><strong>Filtration:</strong> Appropriate grease filters remove grease particles from the exhaust airstream.</li><li><strong>Transportation:</strong> Grease ductwork carries exhaust air toward the outdoor discharge location.</li><li><strong>Exhaust:</strong> The exhaust fan moves the air through the system and discharges it outside.</li><li><strong>Replacement:</strong> Make-up air equipment supplies replacement air to help maintain the building&apos;s airflow balance.</li></ol>
+            <p>All five stages must work together. A problem with hood capture, ductwork, fan performance or replacement air can affect the operation of the complete system.</p>
           </>
         ),
       },
-
       {
-        title: "Kitchen Exhaust Hood Services – Detroit, MI",
+        title: "How to Choose the Right Ventilation System for Your Restaurant",
         paragraph: (
           <>
-            We provide kitchen exhaust hood installation, commercial ventilation
-            design, exhaust fan and ductwork setup, make-up air systems,
-            maintenance, and consultation for{" "}
-            <Link
-              href="/services/kitchen-exhaust-systems-detroit"
-              className="text-[#8b5428] hover:text-blue-800 underline"
-            >
-              commercial kitchens in Detroit and surrounding areas
-            </Link>
-            . Our team ensures safety and compliance.
+            <p>Choosing restaurant ventilation equipment requires more than selecting a hood based on its dimensions. Consider these factors before beginning an installation project.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">1. Identify the Cooking Equipment</p>
+            <p className="mt-2">Identify every appliance that will operate under the exhaust hood. A restaurant using deep fryers and charbroilers may need a different exhaust arrangement from a commercial kitchen that primarily uses steam equipment.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">2. Evaluate the Kitchen Layout</p>
+            <p className="mt-2">The kitchen layout affects hood placement, duct routing, fan location and make-up air distribution. Consider ceiling height, structural elements, available roof access and the location of cooking equipment.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">3. Determine the Appropriate Hood Type</p>
+            <p className="mt-2">Identify whether the cooking equipment requires a Type I or Type II hood. The selection must account for appliance requirements and applicable mechanical code provisions.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">4. Plan Exhaust Airflow</p>
+            <p className="mt-2">Exhaust airflow requirements depend on the hood design, cooking equipment, installation configuration and applicable requirements. A qualified professional should evaluate these factors before selecting the exhaust fan.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">5. Coordinate Make-Up Air</p>
+            <p className="mt-2">The replacement air system should be considered as part of the complete ventilation design. Poor coordination between exhaust and make-up air can create pressure imbalances and ventilation problems.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">6. Consider Installation and Code Requirements</p>
+            <p className="mt-2">Commercial kitchen ventilation projects may involve mechanical permits, equipment specifications, fire protection requirements and inspections. In Detroit and throughout Michigan, applicable building and mechanical requirements should be reviewed with the authority having jurisdiction.</p>
           </>
         ),
       },
-
       {
-        title: "Contact Us",
+        title: "Commercial Kitchen Ventilation Installation Process",
         paragraph: (
           <>
-            Address: 11402 Schaefer Hwy, Detroit, MI 48227. Phone: 313-931-3070.
-            Email: desertinalaska@outlook.com. Whether you’re opening a new
-            restaurant or upgrading your kitchen, the right ventilation system
-            keeps your business safe, efficient, and compliant.
+            <p>A commercial kitchen ventilation installation requires planning around the restaurant&apos;s equipment, building layout and operational requirements.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Step 1: Review the Kitchen and Cooking Equipment</p><p className="mt-2">Identify the cooking appliances, their positions, equipment specifications and expected cooking operations.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Step 2: Evaluate the Installation Area</p><p className="mt-2">Review the kitchen dimensions, ceiling conditions, duct routes, roof access and available mechanical space.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Step 3: Plan the Ventilation System</p><p className="mt-2">Determine the appropriate exhaust hood arrangement, exhaust fan requirements, ductwork configuration and make-up air provisions.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Step 4: Coordinate Installation Requirements</p><p className="mt-2">Confirm equipment specifications, applicable codes, permitting requirements and coordination with other building systems.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Step 5: Install the Ventilation Equipment</p><p className="mt-2">Installation may include the exhaust hood, grease ductwork, exhaust fan and make-up air equipment, depending on the project scope.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Step 6: Complete Appropriate Testing and Inspection</p><p className="mt-2">The completed installation should be evaluated through the inspections, airflow testing and other verification required for the project.</p>
+          </>
+        ),
+      },
+      {
+        title: "How Much Does Commercial Kitchen Ventilation Installation Cost?",
+        paragraph: (
+          <>
+            <p>The cost of installing a restaurant ventilation system depends on the equipment, building conditions and complexity of the project. There is no single price that applies to every commercial kitchen.</p>
+            <div className="overflow-x-auto my-6"><table className="min-w-full border-collapse border border-gray-300 text-left"><thead><tr className="bg-gray-50"><th className="border border-gray-300 p-3 font-semibold text-[#3b2a1f]">Cost factor</th><th className="border border-gray-300 p-3 font-semibold text-[#3b2a1f]">Why it matters</th></tr></thead><tbody>
+              <tr><td className="border border-gray-300 p-3">Exhaust hood type and size</td><td className="border border-gray-300 p-3">Determines equipment specifications and installation requirements</td></tr>
+              <tr className="bg-gray-50/50"><td className="border border-gray-300 p-3">Exhaust fan capacity</td><td className="border border-gray-300 p-3">Affects fan selection and system configuration</td></tr>
+              <tr><td className="border border-gray-300 p-3">Grease ductwork</td><td className="border border-gray-300 p-3">Length, materials, routing and accessibility influence installation work</td></tr>
+              <tr className="bg-gray-50/50"><td className="border border-gray-300 p-3">Make-up air equipment</td><td className="border border-gray-300 p-3">Additional equipment may be needed to balance replacement air</td></tr>
+              <tr><td className="border border-gray-300 p-3">Building configuration</td><td className="border border-gray-300 p-3">Ceiling height, roof access and structural conditions affect installation</td></tr>
+              <tr className="bg-gray-50/50"><td className="border border-gray-300 p-3">Electrical and mechanical work</td><td className="border border-gray-300 p-3">Equipment connections and coordination can affect project scope</td></tr>
+              <tr><td className="border border-gray-300 p-3">Permits and inspections</td><td className="border border-gray-300 p-3">Requirements depend on the project and applicable jurisdiction</td></tr>
+              <tr className="bg-gray-50/50"><td className="border border-gray-300 p-3">Fire protection provisions</td><td className="border border-gray-300 p-3">Required equipment and coordination affect the overall project</td></tr>
+            </tbody></table></div>
+            <p>For an accurate project budget, the restaurant&apos;s equipment list, building layout and installation requirements should be evaluated first.</p>
+          </>
+        ),
+      },
+      {
+        title: "Common Restaurant Ventilation Problems and Their Causes",
+        paragraph: (
+          <>
+            <p>Even properly selected equipment can experience performance problems if components are damaged, poorly maintained or incorrectly configured.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Excessive Smoke Around Cooking Equipment</p><p className="mt-2">Possible causes include insufficient airflow, incorrect hood positioning, poor capture performance or airflow interference.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Strong Cooking Odors Outside the Kitchen</p><p className="mt-2">Odors may spread when exhaust capture or discharge arrangements are inadequate.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Grease Accumulation in Exhaust Ducts</p><p className="mt-2">Grease buildup can occur when filtration, cleaning or system maintenance is inadequate. It is important to follow applicable inspection and cleaning requirements.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Excessive Heat in the Kitchen</p><p className="mt-2">Insufficient exhaust performance, poor airflow distribution or inadequate replacement air may contribute to uncomfortable temperatures.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Negative Building Pressure</p><p className="mt-2">When exhaust air removal exceeds available replacement air, the building may develop negative pressure. This can affect door operation, air distribution and hood performance.</p>
+            <p className="mt-4">If these problems persist, a professional evaluation can help identify the cause and determine whether equipment adjustments, repairs or system upgrades are appropriate.</p>
+          </>
+        ),
+      },
+      {
+        title: "Commercial Kitchen Ventilation Requirements in Detroit and Michigan",
+        paragraph: (
+          <>
+            <p>Restaurant owners planning a new ventilation installation or renovation should understand the applicable Michigan mechanical and fire safety requirements.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">2021 Michigan Mechanical Code</p><p className="mt-2">Michigan identifies the 2021 Michigan Mechanical Code as its current mechanical code, effective March 12, 2024, according to the state&apos;s Bureau of Construction Codes.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">NFPA 96</p><p className="mt-2">NFPA 96 is the Standard for Ventilation Control and Fire Protection of Commercial Cooking Operations. It addresses fire safety requirements for commercial cooking ventilation systems.</p>
+            <p className="font-semibold text-lg text-[#3b2a1f] mt-6">Mechanical Permits and Inspections</p><p className="mt-2">Depending on the installation, mechanical permits and inspections may be required. The responsible permitting authority should be identified before work begins. Requirements can depend on the building, cooking equipment, installation scope and local jurisdiction.</p>
+            <p className="mt-4">Restaurant owners should verify applicable requirements with the relevant building department and authority having jurisdiction rather than relying on a general online checklist.</p>
+          </>
+        ),
+      },
+      {
+        title: "Commercial Restaurant Ventilation Installation in Detroit",
+        paragraph: (
+          <>
+            <p>Restaurant owners in Detroit and Metro Detroit need ventilation equipment that is appropriate for their cooking operations and building configuration.</p>
+            <p className="mt-4">Desert In Alaska Corp provides complete commercial restaurant ventilation system installation, helping businesses address the major components required for kitchen exhaust and airflow management.</p>
+            <p className="mt-4">Its commercial kitchen ventilation services include:</p>
+            <ul className="list-disc pl-6 my-4 space-y-2"><li>Commercial kitchen exhaust hood installation</li><li>Kitchen exhaust ductwork installation</li><li>Commercial exhaust fan installation</li><li>Make-up air system installation</li><li>Complete restaurant ventilation system installation</li></ul>
+            <p>These services are relevant to restaurants, hotels, cafeterias and other commercial food service facilities planning new kitchens or upgrading existing ventilation equipment.</p>
+          </>
+        ),
+      },
+      {
+        title: "Why Consider Desert In Alaska Corp?",
+        paragraph: (
+          <>
+            <p>Desert In Alaska Corp provides commercial HVAC, fire protection and mechanical services.</p>
+            <p className="mt-4">For businesses looking for more information about the company&apos;s services, visit the <Link href="/" className="text-[#8b5428] hover:underline">Desert In Alaska Homepage</Link>.</p>
+            <p className="mt-4">For commercial kitchen projects, the company provides complete restaurant ventilation system installation rather than focusing on exhaust hoods alone. The installation scope can include the hood, exhaust ductwork, fans and make-up air equipment, depending on the project requirements.</p>
+            <p className="mt-4">Restaurant owners can contact the company to discuss their kitchen layout, cooking equipment and planned ventilation installation.</p>
+          </>
+        ),
+      },
+      {
+        title: "Frequently Asked Questions About Restaurant Ventilation Systems",
+        paragraph: (
+          <>
+            <div className="space-y-3">
+              <details><summary className="font-semibold cursor-pointer">1. What is the best ventilation system for a restaurant?</summary><p className="mt-3">The best restaurant ventilation system depends on the cooking appliances, kitchen layout, building configuration and applicable code requirements. A typical commercial system may include an exhaust hood, grease filters, ductwork, an exhaust fan and make-up air equipment. These components should be selected as one coordinated system.</p></details>
+              <details><summary className="font-semibold cursor-pointer">2. What is the difference between Type I and Type II commercial kitchen hoods?</summary><p className="mt-3">Type I hoods are designed for cooking equipment that produces grease-laden vapors. Type II hoods are generally intended for equipment producing heat, steam or moisture without grease-laden vapors. The correct hood depends on the appliances and applicable mechanical code requirements.</p></details>
+              <details><summary className="font-semibold cursor-pointer">3. Does every restaurant need a commercial kitchen exhaust system?</summary><p className="mt-3">Ventilation requirements depend on the cooking appliances, cooking processes and applicable codes. Commercial cooking equipment that produces smoke or grease-laden vapors generally requires an appropriate exhaust system. The installation should be evaluated based on the actual kitchen equipment and local requirements.</p></details>
+              <details><summary className="font-semibold cursor-pointer">4. What does a complete commercial kitchen ventilation system include?</summary><p className="mt-3">A complete system may include an exhaust hood, grease filters, grease ductwork, an exhaust fan and make-up air equipment. Depending on the cooking operation, appropriate fire suppression equipment may also be required. The final configuration depends on the project design and applicable standards.</p></details>
+              <details><summary className="font-semibold cursor-pointer">5. Why is make-up air important in restaurant ventilation?</summary><p className="mt-3">Make-up air replaces the air removed by kitchen exhaust fans. Without sufficient replacement air, a restaurant may experience negative building pressure, drafts, door-opening difficulties and reduced hood capture performance. Make-up air should be coordinated with the exhaust and HVAC design.</p></details>
+              <details><summary className="font-semibold cursor-pointer">6. How much does restaurant kitchen ventilation installation cost?</summary><p className="mt-3">Installation costs vary based on hood dimensions, exhaust fan capacity, ductwork length, make-up air equipment, building access and project complexity. Permitting and other mechanical work may also affect the budget. A project-specific evaluation is necessary before an accurate estimate can be prepared.</p></details>
+              <details><summary className="font-semibold cursor-pointer">7. What regulations apply to commercial kitchen ventilation in Michigan?</summary><p className="mt-3">Michigan commercial kitchen ventilation installations must be evaluated against applicable mechanical and fire safety requirements. Relevant references include the 2021 Michigan Mechanical Code and NFPA 96, along with applicable local requirements and approvals. The authority having jurisdiction determines which requirements apply to a specific project.</p></details>
+              <details><summary className="font-semibold cursor-pointer">8. Who installs commercial restaurant ventilation systems in Detroit?</summary><p className="mt-3">Desert In Alaska Corp installs complete commercial restaurant ventilation systems in Detroit and Metro Detroit. Its installation services include commercial exhaust hoods, ductwork, exhaust fans and make-up air systems. Restaurant owners can call 313-931-3070 to discuss their installation requirements.</p></details>
+            </div>
+          </>
+        ),
+      },
+      {
+        title: "Contact Desert In Alaska for Commercial Kitchen Ventilation Installation",
+        paragraph: (
+          <>
+            <p>A well-planned restaurant ventilation system brings together exhaust hoods, ductwork, exhaust fans and make-up air equipment to address the demands of commercial cooking.</p>
+            <p className="mt-4">If you are planning a new restaurant kitchen, renovating an existing facility or replacing outdated exhaust equipment, selecting the right installation arrangement is an important step.</p>
+            <p className="mt-4"><Link href="/" className="text-[#8b5428] hover:underline"><strong>Desert In Alaska Corp</strong></Link> installs complete commercial restaurant ventilation systems in Detroit and Metro Detroit.</p>
+            <p className="mt-4"><strong>Call <a href="tel:313-931-3070" className="text-[#8b5428] hover:underline">313-931-3070</a> to discuss your commercial kitchen ventilation installation project.</strong></p>
+            <p className="mt-4">Learn more about our <Link href="/services/kitchen-exhaust-systems-detroit" className="text-[#8b5428] hover:underline">Commercial Kitchen Exhaust Systems in Detroit</Link>.</p>
+            <p className="mt-4">You can also <Link href="/contact" className="text-[#8b5428] hover:underline">Contact Desert In Alaska</Link> to discuss your restaurant ventilation requirements.</p>
           </>
         ),
       },

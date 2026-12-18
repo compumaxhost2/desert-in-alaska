@@ -8,6 +8,11 @@ import { blogs } from "@/data/BlogData";
 
 export default function BlogPage() {
   const router = useRouter();
+  const featuredSlug = "kitchen-exhaust-hood-ventilation-system";
+  const orderedBlogs = [
+    ...blogs.filter((blog) => blog.slug === featuredSlug),
+    ...blogs.filter((blog) => blog.slug !== featuredSlug),
+  ];
 
   return (
     <>
@@ -26,7 +31,7 @@ export default function BlogPage() {
           </div>
 
           <div className="mt-16 grid gap-10 md:grid-cols-2 lg:grid-cols-3">
-            {blogs.map((blog) => (
+            {orderedBlogs.map((blog) => (
               
               <div
                 key={blog.slug}
