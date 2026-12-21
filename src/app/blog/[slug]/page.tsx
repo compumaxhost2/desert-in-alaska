@@ -9,6 +9,12 @@ interface Props {
   params: Promise<{ slug: string }>;
 }
 
+export function generateStaticParams() {
+  return blogs.map((blog) => ({ slug: blog.slug }));
+}
+
+export const revalidate = 86400;
+
 function createAnchorId(title: string) {
   return title
     .toLowerCase()

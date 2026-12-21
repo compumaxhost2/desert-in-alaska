@@ -69,6 +69,16 @@ const nextConfig: NextConfig = {
           "/services/industrial-dry-chemical-fire-suppression-detroit",
         permanent: true, // ✅ 301 redirect (SEO safe)
       },
+      {
+        source: "/services-area",
+        destination: "/services-are",
+        permanent: true,
+      },
+      {
+        source: "/services-area/:path*",
+        destination: "/services-are/:path*",
+        permanent: true,
+      },
     ];
   },
 };

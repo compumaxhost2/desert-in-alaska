@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import ChatWidget from "@/components/ChatWidget";
 import ContactBarTwo from "@/components/ContactBarTwo";
+import WebVitals from "@/components/WebVitals";
+import { headingFont, bodyFont } from "@/app/fonts";
 
 export const metadata: Metadata = {
   title: {
@@ -69,20 +71,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${headingFont.variable} ${bodyFont.variable}`}>
       <head>
-        {/* Fonts */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap"
-          rel="stylesheet"
-        />
-
         {/* ✅ Local Business Schema */}
         <script
           type="application/ld+json"
@@ -136,6 +126,7 @@ export default function RootLayout({
         {children}
         <ChatWidget />
         <ContactBarTwo />
+        <WebVitals />
         {/* ✅ Google Analytics */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-EJE8X4GC1P"
